@@ -1,5 +1,5 @@
 # LangPack Wiki
-* [Definitions](Definitions.md)
-* [Complex Definitions](Complex_Definitions.md)
-* [Groups](Groups.md)
-* [Metadata](Metadata.md)
+* [Definitions](https://github.com/asledgehammer/LangPack/wiki/Definitions)
+* [Complex Definitions](https://github.com/asledgehammer/LangPack/wiki/Complex_Definitions)
+* [Groups](https://github.com/asledgehammer/LangPack/wiki/Groups)
+* [Metadata](https://github.com/asledgehammer/LangPack/wiki/Metadata)
