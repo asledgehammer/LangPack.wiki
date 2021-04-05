@@ -71,7 +71,7 @@ In order to make a custom complex definition, you must first implement the ``Com
 
 After implementing a complex definition, a ``Complex.Loader`` is required to tell the pack to load this instead of as a group. Simply assign this listener using ``LangPack.setLoader()`` prior to loading the pack.
 
-> **NOTE: ** You can override loaders to replace complex implementations already provided.
+> **NOTE:** You can override loaders to replace complex implementations already provided.
 
 
 ##### Example: [StringPool.kt](https://github.com/asledgehammer/LangPack/blob/master/core/src/main/kotlin/jab/sledgehammer/langpack/core/objects/complex/StringPool.kt)
