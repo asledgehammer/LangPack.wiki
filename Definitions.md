@@ -3,7 +3,7 @@
 message: "Hello, world!"
 ```
 This is the most basic example. This is a message without any formatting.
-<br/>
+
 <br/>
 
 # Placeholder
@@ -12,7 +12,7 @@ This is the most basic example. This is a message without any formatting.
 message_player: "Hello, %player%!"
 ```
 - **message_player:** The **player** placeholder would be provided at the time of the call.
-<br/>
+
 <br/>
 
 # Flags & Properties
