@@ -1,7 +1,4 @@
 ## Project Structure
-
-<br/>
-
 ### plugin.yml
 ```yml
 # plugin.yml
